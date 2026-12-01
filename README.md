@@ -1,16 +1,60 @@
-# React + Vite
+# AssetFlow – IT Asset Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Project Overview
+AssetFlow is a full-stack IT Asset Management System developed as the main project of my MERN Stack Development course. It is designed to help organizations manage, monitor and track their IT assets efficiently.
 
-Currently, two official plugins are available:
+## Technologies Used
+- **Frontend:** React.js, HTML, CSS, JavaScript
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Authentication:** JSON Web Token (JWT)
+- **API Testing:** Postman
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Key Features
+- User Registration and Login
+- JWT-based Authentication
+- Role-Based Access Control
+- Admin Dashboard
+- IT Asset Management
+- User Management
+- Asset Request Management
+- Maintenance Tracking
+- Reports
+- Settings
 
-## React Compiler
+## Project Structure
+- `client/` – React frontend
+- `server/` – Node.js and Express backend
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Installation and Setup
 
-## Expanding the Oxlint configuration
+### Clone the Repository
+```bash
+git clone YOUR_REPOSITORY_URL
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Frontend Setup
+```bash
+cd client
+npm install
+npm run dev
+```
+
+### Backend Setup
+```bash
+cd server
+npm install
+```
+
+Create a `.env` file inside the server folder and configure:
+- `MONGO_URI`
+- `JWT_SECRET`
+- `PORT=5000`
+
+Start the backend using the start command configured in `server/package.json`.
+
+## Project Purpose
+This project demonstrates practical implementation of full-stack web development concepts using the MERN stack, including frontend development, backend APIs, database integration and authentication.
+
+## Developer
+MERN Stack Development Course – Main Project
